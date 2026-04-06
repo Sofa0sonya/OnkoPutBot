@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.env
+
+# модели
+models/*.gguf
+
+# данные
+data/*.json
+data/*.faiss
+
+# vscode
+.vscode/

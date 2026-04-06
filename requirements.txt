@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+numpy
+faiss-cpu
+pydantic
+python-dotenv
+json
+os
+math
+llama_cpp
+hashlib
+re
+collections
